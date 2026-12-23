@@ -175,7 +175,7 @@ export default function App() {
   const [activeTab, setActiveTab] = useState<'overview' | 'costs' | 'churn' | 'debt' | 'products' | 'connections'>('overview');
   const [rangeDays, setRangeDays] = useState<7 | 14 | 30 | 90 | 365>(30);
   const [staffRangeDays, setStaffRangeDays] = useState<7 | 30 | 90>(7);
-  const [heatmapBranch, setHeatmapBranch] = useState<'all' | 'q1' | 'q5'>('all');
+  const [heatmapBranch, setHeatmapBranch] = useState<'q1' | 'q5'>('q1');
   const [heatmapRange, setHeatmapRange] = useState<'30d' | '90d' | '2026'>('2026');
   const [selectedSupplier, setSelectedSupplier] = useState<string | null>(null);
   const [productView, setProductView] = useState<'top_rev' | 'top_profit' | 'deep_discount'>('top_rev');
@@ -1254,20 +1254,19 @@ export default function App() {
                   const hmRaw = (snapshot?.haravanSummary as {
                     trafficHeatmap?: HmBucket & { '2026'?: HmBucket; '90d'?: HmBucket; '30d'?: HmBucket };
                   } | undefined)?.trafficHeatmap;
-                  const hmPeriod: HmBucket | undefined = hmRaw?.[heatmapRange] || (hmRaw?.all ? hmRaw : undefined);
-                  const hmData = hmPeriod?.[heatmapBranch] || hmPeriod?.all;
-                  const hmRefAll = hmPeriod?.all || hmData;
+                  const hmPeriod: HmBucket | undefined = hmRaw?.[heatmapRange] || (hmRaw?.q1 || hmRaw?.q5 ? hmRaw : undefined);
+                  const hmData = hmPeriod?.[heatmapBranch] || hmPeriod?.q1 || hmPeriod?.q5;
                   const days = ['Thứ 2', 'Thứ 3', 'Thứ 4', 'Thứ 5', 'Thứ 6', 'Thứ 7', 'Chủ Nhật'];
                   const hours = [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21];
 
-                  // Luôn dùng cùng 1 hệ quy chiếu (max của Tất cả trong cùng timeline) để so sánh công bằng giữa Tất cả / Q1 / Q5
+                  // Luôn dùng cùng 1 hệ quy chiếu chung giữa Quận 1 và Quận 5 trong cùng timeline
                   let maxVal = 0;
-                  if (hmRefAll) {
-                    for (const h of hours) {
-                      for (let d = 0; d < 7; d += 1) {
-                        const c = hmRefAll[`${h}_${d}`] || 0;
-                        if (c > maxVal) maxVal = c;
-                      }
+                  for (const h of hours) {
+                    for (let d = 0; d < 7; d += 1) {
+                      const c1 = hmPeriod?.q1?.[`${h}_${d}`] || 0;
+                      const c5 = hmPeriod?.q5?.[`${h}_${d}`] || 0;
+                      if (c1 > maxVal) maxVal = c1;
+                      if (c5 > maxVal) maxVal = c5;
                     }
                   }
 
@@ -1309,7 +1308,7 @@ export default function App() {
                             Heatmap Giờ vàng &amp; Ngày đông khách ({rangeDesc})
                           </h3>
                           <p className="text-xs text-slate-500 mt-0.5">
-                            Giờ xuất bill Haravan trừ 15 phút (9h–21h) • Dùng chung 1 thang màu chuẩn theo mốc đỉnh ({maxVal} bill)
+                            Giờ xuất bill Haravan trừ 15 phút (9h–21h) • Dùng chung 1 thang màu chuẩn cho Quận 1 &amp; Quận 5 (mốc đỉnh {maxVal} bill)
                           </p>
                         </div>
                         <div className="flex flex-wrap items-center gap-2">
@@ -1338,7 +1337,6 @@ export default function App() {
                           <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-lg">
                             {(
                               [
-                                { k: 'all', label: 'Tất cả' },
                                 { k: 'q1', label: 'Quận 1' },
                                 { k: 'q5', label: 'Quận 5' },
                               ] as const
