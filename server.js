@@ -617,9 +617,11 @@ async function runSyncForOwner(uid, triggeredBy = 'manual') {
           const gatewayMap = new Map();
           const customerCounts = new Map();
           const customerOrderEvents = new Map();
-          const heatmapAll = {};
-          const heatmapQ1 = {};
-          const heatmapQ5 = {};
+          const heatmaps = {
+            '2026': { all: {}, q1: {}, q5: {} },
+            '90d': { all: {}, q1: {}, q5: {} },
+            '30d': { all: {}, q1: {}, q5: {} },
+          };
           const catBillCounts = new Map();
           const sameBillPairs = new Map();
           const catOfItem = (li) => {
@@ -747,9 +749,14 @@ async function runSyncForOwner(uid, triggeredBy = 'manual') {
                 const hmDay = rawDay === 0 ? 6 : rawDay - 1;
                 if (hmHour >= 9 && hmHour <= 21) {
                   const hKey = `${hmHour}_${hmDay}`;
-                  heatmapAll[hKey] = (heatmapAll[hKey] || 0) + 1;
-                  if (Number(ord.location_id) === 159344) heatmapQ1[hKey] = (heatmapQ1[hKey] || 0) + 1;
-                  else if (Number(ord.location_id) === 1188410) heatmapQ5[hKey] = (heatmapQ5[hKey] || 0) + 1;
+                  const addHm = (bucket) => {
+                    bucket.all[hKey] = (bucket.all[hKey] || 0) + 1;
+                    if (Number(ord.location_id) === 159344) bucket.q1[hKey] = (bucket.q1[hKey] || 0) + 1;
+                    else if (Number(ord.location_id) === 1188410) bucket.q5[hKey] = (bucket.q5[hKey] || 0) + 1;
+                  };
+                  addHm(heatmaps['2026']);
+                  if (createdMs >= nowMs - 90 * 86400000) addHm(heatmaps['90d']);
+                  if (createdMs >= nowMs - 30 * 86400000) addHm(heatmaps['30d']);
                 }
               }
 
@@ -954,7 +961,7 @@ async function runSyncForOwner(uid, triggeredBy = 'manual') {
             returningCustomers,
             retentionByWindow,
             crossSell,
-            trafficHeatmap: { all: heatmapAll, q1: heatmapQ1, q5: heatmapQ5 },
+            trafficHeatmap: heatmaps,
             ppf1718Churn: buildProductChurn('isPpf1718', 90, ppfBranchMap),
             macbookChurn: buildProductChurn('isMacbook', 365, macBranchMap),
             ppfOtherIphoneChurn: buildProductChurn('isPpfOtherIphone', 60, otherIphoneBranchMap),

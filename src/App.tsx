@@ -176,6 +176,7 @@ export default function App() {
   const [rangeDays, setRangeDays] = useState<7 | 14 | 30 | 90 | 365>(30);
   const [staffRangeDays, setStaffRangeDays] = useState<7 | 30 | 90>(7);
   const [heatmapBranch, setHeatmapBranch] = useState<'all' | 'q1' | 'q5'>('all');
+  const [heatmapRange, setHeatmapRange] = useState<'30d' | '90d' | '2026'>('2026');
   const [selectedSupplier, setSelectedSupplier] = useState<string | null>(null);
   const [productView, setProductView] = useState<'top_rev' | 'top_profit' | 'deep_discount'>('top_rev');
 
@@ -1249,20 +1250,32 @@ export default function App() {
 
                 {/* Heatmap Giờ vàng & Ngày đông khách (Thứ 2 -> CN, 9h -> 21h, giờ bill - 15 phút) */}
                 {(() => {
+                  type HmBucket = { all?: Record<string, number>; q1?: Record<string, number>; q5?: Record<string, number> };
                   const hmRaw = (snapshot?.haravanSummary as {
-                    trafficHeatmap?: { all?: Record<string, number>; q1?: Record<string, number>; q5?: Record<string, number> };
+                    trafficHeatmap?: HmBucket & { '2026'?: HmBucket; '90d'?: HmBucket; '30d'?: HmBucket };
                   } | undefined)?.trafficHeatmap;
-                  const hmData = hmRaw?.[heatmapBranch] || hmRaw?.all;
+                  const hmPeriod: HmBucket | undefined = hmRaw?.[heatmapRange] || (hmRaw?.all ? hmRaw : undefined);
+                  const hmData = hmPeriod?.[heatmapBranch] || hmPeriod?.all;
+                  const hmRefAll = hmPeriod?.all || hmData;
                   const days = ['Thứ 2', 'Thứ 3', 'Thứ 4', 'Thứ 5', 'Thứ 6', 'Thứ 7', 'Chủ Nhật'];
                   const hours = [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21];
 
+                  // Luôn dùng cùng 1 hệ quy chiếu (max của Tất cả trong cùng timeline) để so sánh công bằng giữa Tất cả / Q1 / Q5
                   let maxVal = 0;
+                  if (hmRefAll) {
+                    for (const h of hours) {
+                      for (let d = 0; d < 7; d += 1) {
+                        const c = hmRefAll[`${h}_${d}`] || 0;
+                        if (c > maxVal) maxVal = c;
+                      }
+                    }
+                  }
+
                   const topSlots: Array<{ label: string; count: number }> = [];
                   if (hmData) {
                     for (const h of hours) {
                       for (let d = 0; d < 7; d += 1) {
                         const c = hmData[`${h}_${d}`] || 0;
-                        if (c > maxVal) maxVal = c;
                         if (c > 0) topSlots.push({ label: `${days[d]} ${h}h`, count: c });
                       }
                     }
@@ -1278,44 +1291,78 @@ export default function App() {
                     return 'bg-indigo-50 text-indigo-700';
                   };
 
+                  const t25 = Math.round(maxVal * 0.25);
+                  const t50 = Math.round(maxVal * 0.5);
+                  const t75 = Math.round(maxVal * 0.75);
+                  const rangeDesc =
+                    heatmapRange === '30d'
+                      ? '30 ngày gần nhất'
+                      : heatmapRange === '90d'
+                        ? '90 ngày gần nhất'
+                        : 'Toàn bộ 2026 (01/01/2026 – hiện tại)';
+
                   return (
                     <div className="bg-white rounded-2xl border border-slate-200 p-5">
                       <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
                         <div>
                           <h3 className="text-sm font-bold text-slate-900">
-                            Heatmap Giờ vàng &amp; Ngày đông khách (2026)
+                            Heatmap Giờ vàng &amp; Ngày đông khách ({rangeDesc})
                           </h3>
                           <p className="text-xs text-slate-500 mt-0.5">
-                            Tính theo giờ xuất bill Haravan trừ 15 phút (giờ khách vào thực tế) từ 9h đến 21h để phân bổ nhân sự
+                            Giờ xuất bill Haravan trừ 15 phút (9h–21h) • Dùng chung 1 thang màu chuẩn theo mốc đỉnh ({maxVal} bill)
                           </p>
                         </div>
-                        <div className="flex items-center gap-1.5 bg-slate-100 p-1 rounded-lg">
-                          {(
-                            [
-                              { k: 'all', label: 'Tất cả' },
-                              { k: 'q1', label: 'Quận 1' },
-                              { k: 'q5', label: 'Quận 5' },
-                            ] as const
-                          ).map((opt) => (
-                            <button
-                              key={opt.k}
-                              type="button"
-                              onClick={() => setHeatmapBranch(opt.k)}
-                              className={`px-3 py-1 rounded-md text-xs font-semibold transition cursor-pointer ${
-                                heatmapBranch === opt.k
-                                  ? 'bg-white text-indigo-600 shadow-xs'
-                                  : 'text-slate-600 hover:text-slate-900'
-                              }`}
-                            >
-                              {opt.label}
-                            </button>
-                          ))}
+                        <div className="flex flex-wrap items-center gap-2">
+                          <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-lg">
+                            {(
+                              [
+                                { k: '30d', label: '30 ngày' },
+                                { k: '90d', label: '90 ngày' },
+                                { k: '2026', label: 'Toàn bộ 2026' },
+                              ] as const
+                            ).map((opt) => (
+                              <button
+                                key={opt.k}
+                                type="button"
+                                onClick={() => setHeatmapRange(opt.k)}
+                                className={`px-2.5 py-1 rounded-md text-xs font-semibold transition cursor-pointer ${
+                                  heatmapRange === opt.k
+                                    ? 'bg-white text-slate-900 shadow-xs'
+                                    : 'text-slate-600 hover:text-slate-900'
+                                }`}
+                              >
+                                {opt.label}
+                              </button>
+                            ))}
+                          </div>
+                          <div className="flex items-center gap-1 bg-slate-100 p-1 rounded-lg">
+                            {(
+                              [
+                                { k: 'all', label: 'Tất cả' },
+                                { k: 'q1', label: 'Quận 1' },
+                                { k: 'q5', label: 'Quận 5' },
+                              ] as const
+                            ).map((opt) => (
+                              <button
+                                key={opt.k}
+                                type="button"
+                                onClick={() => setHeatmapBranch(opt.k)}
+                                className={`px-2.5 py-1 rounded-md text-xs font-semibold transition cursor-pointer ${
+                                  heatmapBranch === opt.k
+                                    ? 'bg-white text-indigo-600 shadow-xs'
+                                    : 'text-slate-600 hover:text-slate-900'
+                                }`}
+                              >
+                                {opt.label}
+                              </button>
+                            ))}
+                          </div>
                         </div>
                       </div>
 
                       {!hmData ? (
                         <div className="py-8 text-center text-xs text-slate-500">
-                          Chưa có dữ liệu Heatmap. Hãy bấm <strong>&ldquo;Đồng bộ ngay&rdquo;</strong> để tính toán từ đơn hàng Haravan 2026.
+                          Chưa có dữ liệu Heatmap. Hãy bấm <strong>&ldquo;Đồng bộ ngay&rdquo;</strong> để tính toán từ đơn hàng Haravan.
                         </div>
                       ) : (
                         <>
@@ -1356,13 +1403,13 @@ export default function App() {
                           </div>
 
                           <div className="mt-3 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500">
-                            <div className="flex items-center gap-2">
-                              <span>Mật độ:</span>
+                            <div className="flex flex-wrap items-center gap-2">
+                              <span>Thang màu chung:</span>
                               <span className="px-2 py-0.5 rounded bg-slate-50 text-slate-500 border border-slate-200">0</span>
-                              <span className="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700">Thấp</span>
-                              <span className="px-2 py-0.5 rounded bg-indigo-200 text-indigo-900">Trung bình</span>
-                              <span className="px-2 py-0.5 rounded bg-amber-300 text-amber-950">Cao</span>
-                              <span className="px-2 py-0.5 rounded bg-rose-500 text-white font-semibold">Đỉnh điểm</span>
+                              <span className="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700">1–{t25}</span>
+                              <span className="px-2 py-0.5 rounded bg-indigo-200 text-indigo-900">{t25 + 1}–{t50}</span>
+                              <span className="px-2 py-0.5 rounded bg-amber-300 text-amber-950">{t50 + 1}–{t75}</span>
+                              <span className="px-2 py-0.5 rounded bg-rose-500 text-white font-semibold">&gt;{t75} bill</span>
                             </div>
                             {topSlots.length > 0 && (
                               <div>
