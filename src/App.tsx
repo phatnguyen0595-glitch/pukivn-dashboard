@@ -175,6 +175,7 @@ export default function App() {
   const [activeTab, setActiveTab] = useState<'overview' | 'costs' | 'churn' | 'debt' | 'products' | 'connections'>('overview');
   const [rangeDays, setRangeDays] = useState<7 | 14 | 30 | 90 | 365>(30);
   const [staffRangeDays, setStaffRangeDays] = useState<7 | 30 | 90>(7);
+  const [heatmapBranch, setHeatmapBranch] = useState<'all' | 'q1' | 'q5'>('all');
   const [selectedSupplier, setSelectedSupplier] = useState<string | null>(null);
   const [productView, setProductView] = useState<'top_rev' | 'top_profit' | 'deep_discount'>('top_rev');
 
@@ -1245,6 +1246,141 @@ export default function App() {
                     </div>
                   </div>
                 )}
+
+                {/* Heatmap Giờ vàng & Ngày đông khách (Thứ 2 -> CN, 9h -> 21h, giờ bill - 15 phút) */}
+                {(() => {
+                  const hmRaw = (snapshot?.haravanSummary as {
+                    trafficHeatmap?: { all?: Record<string, number>; q1?: Record<string, number>; q5?: Record<string, number> };
+                  } | undefined)?.trafficHeatmap;
+                  const hmData = hmRaw?.[heatmapBranch] || hmRaw?.all;
+                  const days = ['Thứ 2', 'Thứ 3', 'Thứ 4', 'Thứ 5', 'Thứ 6', 'Thứ 7', 'Chủ Nhật'];
+                  const hours = [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21];
+
+                  let maxVal = 0;
+                  const topSlots: Array<{ label: string; count: number }> = [];
+                  if (hmData) {
+                    for (const h of hours) {
+                      for (let d = 0; d < 7; d += 1) {
+                        const c = hmData[`${h}_${d}`] || 0;
+                        if (c > maxVal) maxVal = c;
+                        if (c > 0) topSlots.push({ label: `${days[d]} ${h}h`, count: c });
+                      }
+                    }
+                  }
+                  topSlots.sort((a, b) => b.count - a.count);
+
+                  const cellStyle = (c: number) => {
+                    if (c === 0 || maxVal === 0) return 'bg-slate-50 text-slate-400';
+                    const ratio = c / maxVal;
+                    if (ratio > 0.75) return 'bg-rose-500 text-white font-bold';
+                    if (ratio > 0.5) return 'bg-amber-300 text-amber-950 font-semibold';
+                    if (ratio > 0.25) return 'bg-indigo-200 text-indigo-900 font-medium';
+                    return 'bg-indigo-50 text-indigo-700';
+                  };
+
+                  return (
+                    <div className="bg-white rounded-2xl border border-slate-200 p-5">
+                      <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
+                        <div>
+                          <h3 className="text-sm font-bold text-slate-900">
+                            Heatmap Giờ vàng &amp; Ngày đông khách (2026)
+                          </h3>
+                          <p className="text-xs text-slate-500 mt-0.5">
+                            Tính theo giờ xuất bill Haravan trừ 15 phút (giờ khách vào thực tế) từ 9h đến 21h để phân bổ nhân sự
+                          </p>
+                        </div>
+                        <div className="flex items-center gap-1.5 bg-slate-100 p-1 rounded-lg">
+                          {(
+                            [
+                              { k: 'all', label: 'Tất cả' },
+                              { k: 'q1', label: 'Quận 1' },
+                              { k: 'q5', label: 'Quận 5' },
+                            ] as const
+                          ).map((opt) => (
+                            <button
+                              key={opt.k}
+                              type="button"
+                              onClick={() => setHeatmapBranch(opt.k)}
+                              className={`px-3 py-1 rounded-md text-xs font-semibold transition cursor-pointer ${
+                                heatmapBranch === opt.k
+                                  ? 'bg-white text-indigo-600 shadow-xs'
+                                  : 'text-slate-600 hover:text-slate-900'
+                              }`}
+                            >
+                              {opt.label}
+                            </button>
+                          ))}
+                        </div>
+                      </div>
+
+                      {!hmData ? (
+                        <div className="py-8 text-center text-xs text-slate-500">
+                          Chưa có dữ liệu Heatmap. Hãy bấm <strong>&ldquo;Đồng bộ ngay&rdquo;</strong> để tính toán từ đơn hàng Haravan 2026.
+                        </div>
+                      ) : (
+                        <>
+                          <div className="overflow-x-auto">
+                            <table className="w-full text-xs border-separate border-spacing-1">
+                              <thead>
+                                <tr>
+                                  <th className="px-2 py-1.5 text-left text-slate-500 font-semibold w-16">Giờ</th>
+                                  {days.map((dayLabel) => (
+                                    <th key={dayLabel} className="px-2 py-1.5 text-center text-slate-700 font-semibold">
+                                      {dayLabel}
+                                    </th>
+                                  ))}
+                                </tr>
+                              </thead>
+                              <tbody>
+                                {hours.map((h) => (
+                                  <tr key={h}>
+                                    <td className="px-2 py-1.5 font-semibold text-slate-600 whitespace-nowrap">
+                                      {String(h).padStart(2, '0')}:00
+                                    </td>
+                                    {days.map((dayLabel, dIdx) => {
+                                      const c = hmData[`${h}_${dIdx}`] || 0;
+                                      return (
+                                        <td
+                                          key={`${h}_${dIdx}`}
+                                          title={`${dayLabel} • ${h}:00–${h}:59: ${c} bill`}
+                                          className={`px-2 py-2 text-center rounded-lg transition ${cellStyle(c)}`}
+                                        >
+                                          {c}
+                                        </td>
+                                      );
+                                    })}
+                                  </tr>
+                                ))}
+                              </tbody>
+                            </table>
+                          </div>
+
+                          <div className="mt-3 pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500">
+                            <div className="flex items-center gap-2">
+                              <span>Mật độ:</span>
+                              <span className="px-2 py-0.5 rounded bg-slate-50 text-slate-500 border border-slate-200">0</span>
+                              <span className="px-2 py-0.5 rounded bg-indigo-50 text-indigo-700">Thấp</span>
+                              <span className="px-2 py-0.5 rounded bg-indigo-200 text-indigo-900">Trung bình</span>
+                              <span className="px-2 py-0.5 rounded bg-amber-300 text-amber-950">Cao</span>
+                              <span className="px-2 py-0.5 rounded bg-rose-500 text-white font-semibold">Đỉnh điểm</span>
+                            </div>
+                            {topSlots.length > 0 && (
+                              <div>
+                                Khung giờ vàng:{' '}
+                                <strong className="text-rose-600">
+                                  {topSlots
+                                    .slice(0, 3)
+                                    .map((s) => `${s.label} (${s.count})`)
+                                    .join(' • ')}
+                                </strong>
+                              </div>
+                            )}
+                          </div>
+                        </>
+                      )}
+                    </div>
+                  );
+                })()}
 
                 {/* Daily Table */}
                 <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden">
