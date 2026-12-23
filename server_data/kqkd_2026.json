@@ -1,0 +1,2312 @@
+[
+  {
+    "date": "2026-01-01",
+    "branchRevenue": 3060000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-02",
+    "branchRevenue": 6793000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-03",
+    "branchRevenue": 3857000,
+    "cogs": 0,
+    "operatingCost": 23255000,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-01-04",
+    "branchRevenue": 3703000,
+    "cogs": 0,
+    "operatingCost": 2009000,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-01-05",
+    "branchRevenue": 5410000,
+    "cogs": 9410000,
+    "operatingCost": 95000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-06",
+    "branchRevenue": 1507000,
+    "cogs": 0,
+    "operatingCost": 20000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-07",
+    "branchRevenue": 3104000,
+    "cogs": 3000000,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-08",
+    "branchRevenue": 3537000,
+    "cogs": 0,
+    "operatingCost": 270000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-09",
+    "branchRevenue": 2963000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-01-10",
+    "branchRevenue": 3822000,
+    "cogs": 0,
+    "operatingCost": 195000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-11",
+    "branchRevenue": 2835000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-12",
+    "branchRevenue": 3538000,
+    "cogs": 0,
+    "operatingCost": 67000,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-01-13",
+    "branchRevenue": 3279000,
+    "cogs": 0,
+    "operatingCost": 85000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-14",
+    "branchRevenue": 2380000,
+    "cogs": 0,
+    "operatingCost": 910000,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-01-15",
+    "branchRevenue": 4725000,
+    "cogs": 4275000,
+    "operatingCost": 10020000,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-01-16",
+    "branchRevenue": 4815000,
+    "cogs": 0,
+    "operatingCost": 40000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-17",
+    "branchRevenue": 4955000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-01-18",
+    "branchRevenue": 7885000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-19",
+    "branchRevenue": 4142000,
+    "cogs": 0,
+    "operatingCost": 45000,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-01-20",
+    "branchRevenue": 1753000,
+    "cogs": 0,
+    "operatingCost": 3518000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-21",
+    "branchRevenue": 5015000,
+    "cogs": 0,
+    "operatingCost": 60000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-22",
+    "branchRevenue": 3790000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-23",
+    "branchRevenue": 4804000,
+    "cogs": 11010000,
+    "operatingCost": 62000,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-01-24",
+    "branchRevenue": 4304000,
+    "cogs": 0,
+    "operatingCost": 20000,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-01-25",
+    "branchRevenue": 4304000,
+    "cogs": 160000,
+    "operatingCost": 33000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-26",
+    "branchRevenue": 3130000,
+    "cogs": 1663000,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-27",
+    "branchRevenue": 3628000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-28",
+    "branchRevenue": 4459000,
+    "cogs": 300000,
+    "operatingCost": 3799000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-29",
+    "branchRevenue": 4757000,
+    "cogs": 2190000,
+    "operatingCost": 30000,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-01-30",
+    "branchRevenue": 6503000,
+    "cogs": 4000000,
+    "operatingCost": 220000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-01-31",
+    "branchRevenue": 4416000,
+    "cogs": 0,
+    "operatingCost": 83350000,
+    "kqkdAds": 5000000
+  },
+  {
+    "date": "2026-02-01",
+    "branchRevenue": 4140000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-02-02",
+    "branchRevenue": 4391000,
+    "cogs": 0,
+    "operatingCost": 20420000,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-02-03",
+    "branchRevenue": 4942000,
+    "cogs": 0,
+    "operatingCost": 302000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-02-04",
+    "branchRevenue": 6205000,
+    "cogs": 0,
+    "operatingCost": 20000,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-02-05",
+    "branchRevenue": 4285000,
+    "cogs": 5113000,
+    "operatingCost": 2433000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-02-06",
+    "branchRevenue": 3327000,
+    "cogs": 3000000,
+    "operatingCost": 380000,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-02-07",
+    "branchRevenue": 7000000,
+    "cogs": 0,
+    "operatingCost": 140000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-02-08",
+    "branchRevenue": 4720000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-02-09",
+    "branchRevenue": 6733000,
+    "cogs": 0,
+    "operatingCost": 300000,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-02-10",
+    "branchRevenue": 6186000,
+    "cogs": 0,
+    "operatingCost": 220000,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-02-11",
+    "branchRevenue": 5901000,
+    "cogs": 5526000,
+    "operatingCost": 594000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-02-12",
+    "branchRevenue": 9498000,
+    "cogs": 280000,
+    "operatingCost": 799000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-02-13",
+    "branchRevenue": 11154000,
+    "cogs": 0,
+    "operatingCost": 1533000,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-02-14",
+    "branchRevenue": 10158000,
+    "cogs": 0,
+    "operatingCost": 184000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-02-15",
+    "branchRevenue": 0,
+    "cogs": 540000,
+    "operatingCost": 10000000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-02-20",
+    "branchRevenue": 0,
+    "cogs": 0,
+    "operatingCost": 278000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-02-23",
+    "branchRevenue": 9613000,
+    "cogs": 0,
+    "operatingCost": 245000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-02-24",
+    "branchRevenue": 3665000,
+    "cogs": 0,
+    "operatingCost": 133000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-02-25",
+    "branchRevenue": 6115000,
+    "cogs": 0,
+    "operatingCost": 172000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-02-26",
+    "branchRevenue": 3970000,
+    "cogs": 0,
+    "operatingCost": 314000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-02-27",
+    "branchRevenue": 3075000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-02-28",
+    "branchRevenue": 5523000,
+    "cogs": 0,
+    "operatingCost": 337000,
+    "kqkdAds": 5000000
+  },
+  {
+    "date": "2026-02-31",
+    "branchRevenue": 0,
+    "cogs": 0,
+    "operatingCost": 40043000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-01",
+    "branchRevenue": 4573000,
+    "cogs": 0,
+    "operatingCost": 500000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-02",
+    "branchRevenue": 3885000,
+    "cogs": 85000,
+    "operatingCost": 69000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-03",
+    "branchRevenue": 3595000,
+    "cogs": 0,
+    "operatingCost": 3261000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-04",
+    "branchRevenue": 4652000,
+    "cogs": 0,
+    "operatingCost": 20000000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-05",
+    "branchRevenue": 4755000,
+    "cogs": 4000000,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-06",
+    "branchRevenue": 4070000,
+    "cogs": 0,
+    "operatingCost": 68000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-07",
+    "branchRevenue": 4985000,
+    "cogs": 2570000,
+    "operatingCost": 142000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-08",
+    "branchRevenue": 8930000,
+    "cogs": 0,
+    "operatingCost": 638000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-09",
+    "branchRevenue": 1725000,
+    "cogs": 7517000,
+    "operatingCost": 702000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-10",
+    "branchRevenue": 5780000,
+    "cogs": 0,
+    "operatingCost": 20000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-11",
+    "branchRevenue": 5999000,
+    "cogs": 0,
+    "operatingCost": 130000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-12",
+    "branchRevenue": 3183000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-13",
+    "branchRevenue": 3090000,
+    "cogs": 0,
+    "operatingCost": 85000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-14",
+    "branchRevenue": 1655000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-15",
+    "branchRevenue": 3720000,
+    "cogs": 0,
+    "operatingCost": 10090000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-16",
+    "branchRevenue": 3985000,
+    "cogs": 0,
+    "operatingCost": 48000,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-03-17",
+    "branchRevenue": 3340000,
+    "cogs": 0,
+    "operatingCost": 30000,
+    "kqkdAds": 500000
+  },
+  {
+    "date": "2026-03-18",
+    "branchRevenue": 4580000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-19",
+    "branchRevenue": 3663000,
+    "cogs": 0,
+    "operatingCost": 290000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-20",
+    "branchRevenue": 8546000,
+    "cogs": 0,
+    "operatingCost": 1411000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-21",
+    "branchRevenue": 4594000,
+    "cogs": 0,
+    "operatingCost": 400000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-22",
+    "branchRevenue": 10026000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-23",
+    "branchRevenue": 4220000,
+    "cogs": 9225000,
+    "operatingCost": 56000,
+    "kqkdAds": 1000000
+  },
+  {
+    "date": "2026-03-24",
+    "branchRevenue": 4601000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-25",
+    "branchRevenue": 975000,
+    "cogs": 0,
+    "operatingCost": 280000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-26",
+    "branchRevenue": 5355000,
+    "cogs": 0,
+    "operatingCost": 211000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-27",
+    "branchRevenue": 3390000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-28",
+    "branchRevenue": 5176000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 1000000
+  },
+  {
+    "date": "2026-03-29",
+    "branchRevenue": 2820000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-30",
+    "branchRevenue": 6170000,
+    "cogs": 6068000,
+    "operatingCost": 91000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-03-31",
+    "branchRevenue": 2180000,
+    "cogs": 0,
+    "operatingCost": 62317000,
+    "kqkdAds": 5000000
+  },
+  {
+    "date": "2026-04-01",
+    "branchRevenue": 3025000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-02",
+    "branchRevenue": 2817000,
+    "cogs": 0,
+    "operatingCost": 420000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-03",
+    "branchRevenue": 2140000,
+    "cogs": 0,
+    "operatingCost": 20032000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-04",
+    "branchRevenue": 3530000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 1000000
+  },
+  {
+    "date": "2026-04-05",
+    "branchRevenue": 5928000,
+    "cogs": 0,
+    "operatingCost": 4747000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-06",
+    "branchRevenue": 6231000,
+    "cogs": 0,
+    "operatingCost": 210000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-07",
+    "branchRevenue": 2400000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-08",
+    "branchRevenue": 4796000,
+    "cogs": 0,
+    "operatingCost": 50000,
+    "kqkdAds": 1000000
+  },
+  {
+    "date": "2026-04-09",
+    "branchRevenue": 2878000,
+    "cogs": 5140000,
+    "operatingCost": 699000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-10",
+    "branchRevenue": 2525000,
+    "cogs": 0,
+    "operatingCost": 209000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-11",
+    "branchRevenue": 2695000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-12",
+    "branchRevenue": 5114000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-13",
+    "branchRevenue": 7235000,
+    "cogs": 0,
+    "operatingCost": 280000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-14",
+    "branchRevenue": 3793000,
+    "cogs": 1788000,
+    "operatingCost": 163000,
+    "kqkdAds": 1000000
+  },
+  {
+    "date": "2026-04-15",
+    "branchRevenue": 5016000,
+    "cogs": 8822000,
+    "operatingCost": 10968000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-16",
+    "branchRevenue": 4603000,
+    "cogs": 0,
+    "operatingCost": 88000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-17",
+    "branchRevenue": 3807000,
+    "cogs": 4200000,
+    "operatingCost": 200000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-18",
+    "branchRevenue": 4450000,
+    "cogs": 0,
+    "operatingCost": 51000,
+    "kqkdAds": 1000000
+  },
+  {
+    "date": "2026-04-19",
+    "branchRevenue": 3385000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-20",
+    "branchRevenue": 4625000,
+    "cogs": 0,
+    "operatingCost": 280000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-21",
+    "branchRevenue": 4160000,
+    "cogs": 0,
+    "operatingCost": 3750000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-22",
+    "branchRevenue": 6053000,
+    "cogs": 0,
+    "operatingCost": 50000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-23",
+    "branchRevenue": 4488000,
+    "cogs": 9360000,
+    "operatingCost": 110000,
+    "kqkdAds": 1000000
+  },
+  {
+    "date": "2026-04-24",
+    "branchRevenue": 1360000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-25",
+    "branchRevenue": 3135000,
+    "cogs": 0,
+    "operatingCost": 269000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-26",
+    "branchRevenue": 2733000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-27",
+    "branchRevenue": 1535000,
+    "cogs": 0,
+    "operatingCost": 38000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-28",
+    "branchRevenue": 4655000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-29",
+    "branchRevenue": 2400000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-04-30",
+    "branchRevenue": 0,
+    "cogs": 0,
+    "operatingCost": 56727000,
+    "kqkdAds": 5000000
+  },
+  {
+    "date": "2026-05-02",
+    "branchRevenue": 4620000,
+    "cogs": 0,
+    "operatingCost": 270000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-03",
+    "branchRevenue": 4450000,
+    "cogs": 0,
+    "operatingCost": 5759000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-04",
+    "branchRevenue": 3960000,
+    "cogs": 0,
+    "operatingCost": 20090000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-05",
+    "branchRevenue": 4201000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 1000000
+  },
+  {
+    "date": "2026-05-06",
+    "branchRevenue": 3425000,
+    "cogs": 0,
+    "operatingCost": 20000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-07",
+    "branchRevenue": 3607000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-08",
+    "branchRevenue": 3190000,
+    "cogs": 0,
+    "operatingCost": 89000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-09",
+    "branchRevenue": 5129000,
+    "cogs": 0,
+    "operatingCost": 132000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-10",
+    "branchRevenue": 4842000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-11",
+    "branchRevenue": 2795000,
+    "cogs": 8583000,
+    "operatingCost": 200000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-12",
+    "branchRevenue": 3802000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 1000000
+  },
+  {
+    "date": "2026-05-13",
+    "branchRevenue": 3265000,
+    "cogs": 0,
+    "operatingCost": 448000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-14",
+    "branchRevenue": 1693000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-15",
+    "branchRevenue": 1676000,
+    "cogs": 0,
+    "operatingCost": 1106000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-16",
+    "branchRevenue": 3425000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-17",
+    "branchRevenue": 5860000,
+    "cogs": 0,
+    "operatingCost": 10220000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-18",
+    "branchRevenue": 4627000,
+    "cogs": 2050000,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-19",
+    "branchRevenue": 2460000,
+    "cogs": 0,
+    "operatingCost": 450000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-20",
+    "branchRevenue": 2670000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-21",
+    "branchRevenue": 2550000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-22",
+    "branchRevenue": 2440000,
+    "cogs": 0,
+    "operatingCost": 60000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-23",
+    "branchRevenue": 3444000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 1000000
+  },
+  {
+    "date": "2026-05-24",
+    "branchRevenue": 4053000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-25",
+    "branchRevenue": 590000,
+    "cogs": 0,
+    "operatingCost": 3840000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-26",
+    "branchRevenue": 4490000,
+    "cogs": 6360000,
+    "operatingCost": 259000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-27",
+    "branchRevenue": 5380000,
+    "cogs": 0,
+    "operatingCost": 335000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-28",
+    "branchRevenue": 3085000,
+    "cogs": 0,
+    "operatingCost": 35000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-29",
+    "branchRevenue": 4970000,
+    "cogs": 0,
+    "operatingCost": 60000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-30",
+    "branchRevenue": 3265000,
+    "cogs": 0,
+    "operatingCost": 120000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-05-31",
+    "branchRevenue": 2527000,
+    "cogs": 0,
+    "operatingCost": 52944000,
+    "kqkdAds": 5000000
+  },
+  {
+    "date": "2026-06-01",
+    "branchRevenue": 3307000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-02",
+    "branchRevenue": 335000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 1500000
+  },
+  {
+    "date": "2026-06-03",
+    "branchRevenue": 5042000,
+    "cogs": 0,
+    "operatingCost": 304000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-04",
+    "branchRevenue": 2970000,
+    "cogs": 0,
+    "operatingCost": 23434000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-05",
+    "branchRevenue": 4410000,
+    "cogs": 0,
+    "operatingCost": 2093000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-06",
+    "branchRevenue": 2330000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-07",
+    "branchRevenue": 7203000,
+    "cogs": 0,
+    "operatingCost": 600000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-08",
+    "branchRevenue": 3400000,
+    "cogs": 0,
+    "operatingCost": 2504000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-09",
+    "branchRevenue": 2381000,
+    "cogs": 2050000,
+    "operatingCost": 4000000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-10",
+    "branchRevenue": 3895000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-11",
+    "branchRevenue": 2105000,
+    "cogs": 0,
+    "operatingCost": 120000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-12",
+    "branchRevenue": 4060000,
+    "cogs": 0,
+    "operatingCost": 52000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-13",
+    "branchRevenue": 3449000,
+    "cogs": 0,
+    "operatingCost": 1085000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-14",
+    "branchRevenue": 2093000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-15",
+    "branchRevenue": 1905000,
+    "cogs": 0,
+    "operatingCost": 208000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-16",
+    "branchRevenue": 5060000,
+    "cogs": 0,
+    "operatingCost": 33000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-17",
+    "branchRevenue": 5579000,
+    "cogs": 0,
+    "operatingCost": 10050000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-18",
+    "branchRevenue": 1756000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 1140000
+  },
+  {
+    "date": "2026-06-19",
+    "branchRevenue": 3297000,
+    "cogs": 2050000,
+    "operatingCost": 180000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-20",
+    "branchRevenue": 2685000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-21",
+    "branchRevenue": 6210000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-22",
+    "branchRevenue": 3785000,
+    "cogs": 2050000,
+    "operatingCost": 530000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-23",
+    "branchRevenue": 4170000,
+    "cogs": 0,
+    "operatingCost": 28000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-24",
+    "branchRevenue": 2210000,
+    "cogs": 0,
+    "operatingCost": 650000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-25",
+    "branchRevenue": 1883000,
+    "cogs": 0,
+    "operatingCost": 119000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-26",
+    "branchRevenue": 4015000,
+    "cogs": 0,
+    "operatingCost": 94000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-27",
+    "branchRevenue": 4435000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-28",
+    "branchRevenue": 2760000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-29",
+    "branchRevenue": 2325000,
+    "cogs": 0,
+    "operatingCost": 185000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-30",
+    "branchRevenue": 1671000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-06-31",
+    "branchRevenue": 0,
+    "cogs": 0,
+    "operatingCost": 53277000,
+    "kqkdAds": 5000000
+  },
+  {
+    "date": "2026-07-01",
+    "branchRevenue": 2683000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-02",
+    "branchRevenue": 3275000,
+    "cogs": 0,
+    "operatingCost": 270000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-03",
+    "branchRevenue": 2683000,
+    "cogs": 0,
+    "operatingCost": 20000000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-04",
+    "branchRevenue": 3455000,
+    "cogs": 0,
+    "operatingCost": 130000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-05",
+    "branchRevenue": 4410000,
+    "cogs": 0,
+    "operatingCost": 1443000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-06",
+    "branchRevenue": 2205000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 3000000
+  },
+  {
+    "date": "2026-07-07",
+    "branchRevenue": 3891000,
+    "cogs": 0,
+    "operatingCost": 2605000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-08",
+    "branchRevenue": 2136000,
+    "cogs": 3360000,
+    "operatingCost": 65000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-09",
+    "branchRevenue": 3321000,
+    "cogs": 0,
+    "operatingCost": 45000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-10",
+    "branchRevenue": 2101000,
+    "cogs": 4000000,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-11",
+    "branchRevenue": 1775000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-12",
+    "branchRevenue": 2140000,
+    "cogs": 0,
+    "operatingCost": 83000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-13",
+    "branchRevenue": 1555000,
+    "cogs": 0,
+    "operatingCost": 360000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-14",
+    "branchRevenue": 2000000,
+    "cogs": 0,
+    "operatingCost": 188000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-15",
+    "branchRevenue": 5430000,
+    "cogs": 0,
+    "operatingCost": 1393000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-16",
+    "branchRevenue": 6698000,
+    "cogs": 0,
+    "operatingCost": 25000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-17",
+    "branchRevenue": 4960000,
+    "cogs": 0,
+    "operatingCost": 10140000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-18",
+    "branchRevenue": 5721000,
+    "cogs": 0,
+    "operatingCost": 146000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-19",
+    "branchRevenue": 2057000,
+    "cogs": 2875000,
+    "operatingCost": 2000000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-20",
+    "branchRevenue": 2025000,
+    "cogs": 0,
+    "operatingCost": 20000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-21",
+    "branchRevenue": 4057000,
+    "cogs": 0,
+    "operatingCost": 160000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-22",
+    "branchRevenue": 2495000,
+    "cogs": 0,
+    "operatingCost": 330000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-23",
+    "branchRevenue": 1091000,
+    "cogs": 5705000,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-24",
+    "branchRevenue": 2375000,
+    "cogs": 0,
+    "operatingCost": 110000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-25",
+    "branchRevenue": 6346000,
+    "cogs": 0,
+    "operatingCost": 178000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-26",
+    "branchRevenue": 3734000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-27",
+    "branchRevenue": 5102000,
+    "cogs": 6550000,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-28",
+    "branchRevenue": 1215000,
+    "cogs": 0,
+    "operatingCost": 80000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-29",
+    "branchRevenue": 3730000,
+    "cogs": 0,
+    "operatingCost": 80000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-30",
+    "branchRevenue": 3075000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-07-31",
+    "branchRevenue": 2835000,
+    "cogs": 0,
+    "operatingCost": 53941000,
+    "kqkdAds": 5000000
+  },
+  {
+    "date": "2026-08-01",
+    "branchRevenue": 4889000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-02",
+    "branchRevenue": 4877000,
+    "cogs": 0,
+    "operatingCost": 270000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-03",
+    "branchRevenue": 1115000,
+    "cogs": 0,
+    "operatingCost": 20000000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-04",
+    "branchRevenue": 2353000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-05",
+    "branchRevenue": 4833000,
+    "cogs": 0,
+    "operatingCost": 31000,
+    "kqkdAds": 2150000
+  },
+  {
+    "date": "2026-08-06",
+    "branchRevenue": 4707000,
+    "cogs": 0,
+    "operatingCost": 4084000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-07",
+    "branchRevenue": 3155000,
+    "cogs": 0,
+    "operatingCost": 1500000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-08",
+    "branchRevenue": 4790000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-09",
+    "branchRevenue": 3457000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-10",
+    "branchRevenue": 1275000,
+    "cogs": 0,
+    "operatingCost": 178000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-11",
+    "branchRevenue": 3040000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-12",
+    "branchRevenue": 2115000,
+    "cogs": 0,
+    "operatingCost": 195000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-13",
+    "branchRevenue": 6660000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-14",
+    "branchRevenue": 2825000,
+    "cogs": 0,
+    "operatingCost": 567000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-15",
+    "branchRevenue": 3553000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-16",
+    "branchRevenue": 4210000,
+    "cogs": 0,
+    "operatingCost": 75000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-17",
+    "branchRevenue": 3508000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-18",
+    "branchRevenue": 1740000,
+    "cogs": 2705000,
+    "operatingCost": 10000000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-19",
+    "branchRevenue": 1145000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-20",
+    "branchRevenue": 5825000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-21",
+    "branchRevenue": 2745000,
+    "cogs": 5050000,
+    "operatingCost": 226000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-22",
+    "branchRevenue": 2005000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-23",
+    "branchRevenue": 4180000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-24",
+    "branchRevenue": 1135000,
+    "cogs": 0,
+    "operatingCost": 50000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-25",
+    "branchRevenue": 4325000,
+    "cogs": 0,
+    "operatingCost": 30000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-26",
+    "branchRevenue": 3290000,
+    "cogs": 3700000,
+    "operatingCost": 317000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-27",
+    "branchRevenue": 5463000,
+    "cogs": 0,
+    "operatingCost": 172000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-28",
+    "branchRevenue": 6252000,
+    "cogs": 0,
+    "operatingCost": 436000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-29",
+    "branchRevenue": 2345000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-30",
+    "branchRevenue": 2025000,
+    "cogs": 0,
+    "operatingCost": 13000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-08-31",
+    "branchRevenue": 2755000,
+    "cogs": 0,
+    "operatingCost": 54244000,
+    "kqkdAds": 5000000
+  },
+  {
+    "date": "2026-09-02",
+    "branchRevenue": 0,
+    "cogs": 0,
+    "operatingCost": 270000,
+    "kqkdAds": 2032000
+  },
+  {
+    "date": "2026-09-03",
+    "branchRevenue": 3825000,
+    "cogs": 3610000,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-04",
+    "branchRevenue": 945000,
+    "cogs": 0,
+    "operatingCost": 20034000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-05",
+    "branchRevenue": 5094000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-06",
+    "branchRevenue": 1941000,
+    "cogs": 0,
+    "operatingCost": 1415000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-07",
+    "branchRevenue": 2510000,
+    "cogs": 0,
+    "operatingCost": 3063000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-08",
+    "branchRevenue": 2105000,
+    "cogs": 0,
+    "operatingCost": 120000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-09",
+    "branchRevenue": 1240000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-10",
+    "branchRevenue": 1630000,
+    "cogs": 3000000,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-11",
+    "branchRevenue": 2232000,
+    "cogs": 0,
+    "operatingCost": 279000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-12",
+    "branchRevenue": 2032000,
+    "cogs": 3000000,
+    "operatingCost": 324000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-13",
+    "branchRevenue": 4035000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-14",
+    "branchRevenue": 2315000,
+    "cogs": 0,
+    "operatingCost": 30000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-15",
+    "branchRevenue": 2915000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-16",
+    "branchRevenue": 4615000,
+    "cogs": 0,
+    "operatingCost": 539000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-17",
+    "branchRevenue": 1930000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-18",
+    "branchRevenue": 10537000,
+    "cogs": 0,
+    "operatingCost": 10057000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-19",
+    "branchRevenue": 8927000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-20",
+    "branchRevenue": 11743000,
+    "cogs": 6000000,
+    "operatingCost": 57000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-21",
+    "branchRevenue": 7397000,
+    "cogs": 8820000,
+    "operatingCost": 137000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-22",
+    "branchRevenue": 4095000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-23",
+    "branchRevenue": 2080000,
+    "cogs": 5050000,
+    "operatingCost": 30000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-24",
+    "branchRevenue": 2959000,
+    "cogs": 0,
+    "operatingCost": 229000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-25",
+    "branchRevenue": 5228000,
+    "cogs": 270000,
+    "operatingCost": 489000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-26",
+    "branchRevenue": 4941000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-27",
+    "branchRevenue": 3185000,
+    "cogs": 0,
+    "operatingCost": 32000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-28",
+    "branchRevenue": 6814000,
+    "cogs": 3164000,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-29",
+    "branchRevenue": 3773000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-09-30",
+    "branchRevenue": 5077000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 5000000
+  },
+  {
+    "date": "2026-09-31",
+    "branchRevenue": 0,
+    "cogs": 0,
+    "operatingCost": 53935000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-01",
+    "branchRevenue": 936000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-02",
+    "branchRevenue": 5502000,
+    "cogs": 0,
+    "operatingCost": 20585000,
+    "kqkdAds": 2109000
+  },
+  {
+    "date": "2026-10-03",
+    "branchRevenue": 8208000,
+    "cogs": 0,
+    "operatingCost": 2523000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-04",
+    "branchRevenue": 6771000,
+    "cogs": 0,
+    "operatingCost": 18000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-05",
+    "branchRevenue": 7016000,
+    "cogs": 0,
+    "operatingCost": 1104000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-06",
+    "branchRevenue": 5624000,
+    "cogs": 0,
+    "operatingCost": 343000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-07",
+    "branchRevenue": 3410000,
+    "cogs": 0,
+    "operatingCost": 27000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-08",
+    "branchRevenue": 3744000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-09",
+    "branchRevenue": 5195000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-10",
+    "branchRevenue": 7626000,
+    "cogs": 10355000,
+    "operatingCost": 105000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-11",
+    "branchRevenue": 6763000,
+    "cogs": 0,
+    "operatingCost": 120000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-12",
+    "branchRevenue": 6369000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-13",
+    "branchRevenue": 3710000,
+    "cogs": 5050000,
+    "operatingCost": 89000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-14",
+    "branchRevenue": 6020000,
+    "cogs": 0,
+    "operatingCost": 87000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-15",
+    "branchRevenue": 6343000,
+    "cogs": 0,
+    "operatingCost": 10000000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-16",
+    "branchRevenue": 5285000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-17",
+    "branchRevenue": 7029000,
+    "cogs": 5050000,
+    "operatingCost": 354000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-18",
+    "branchRevenue": 6403000,
+    "cogs": 495000,
+    "operatingCost": 280000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-19",
+    "branchRevenue": 8151000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-20",
+    "branchRevenue": 3075000,
+    "cogs": 5575000,
+    "operatingCost": 2900000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-21",
+    "branchRevenue": 6094000,
+    "cogs": 0,
+    "operatingCost": 100000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-22",
+    "branchRevenue": 4293000,
+    "cogs": 0,
+    "operatingCost": 60000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-23",
+    "branchRevenue": 4457000,
+    "cogs": 0,
+    "operatingCost": 110000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-24",
+    "branchRevenue": 8422000,
+    "cogs": 0,
+    "operatingCost": 211000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-25",
+    "branchRevenue": 8915000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-26",
+    "branchRevenue": 5722000,
+    "cogs": 485000,
+    "operatingCost": 130000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-27",
+    "branchRevenue": 5475000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-28",
+    "branchRevenue": 4088000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-29",
+    "branchRevenue": 8243000,
+    "cogs": 0,
+    "operatingCost": 234000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-30",
+    "branchRevenue": 6197000,
+    "cogs": 0,
+    "operatingCost": 60000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-10-31",
+    "branchRevenue": 5683000,
+    "cogs": 13214000,
+    "operatingCost": 65063000,
+    "kqkdAds": 5000000
+  },
+  {
+    "date": "2026-11-01",
+    "branchRevenue": 6897000,
+    "cogs": 0,
+    "operatingCost": 187000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-02",
+    "branchRevenue": 7590000,
+    "cogs": 0,
+    "operatingCost": 20270000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-03",
+    "branchRevenue": 6631000,
+    "cogs": 0,
+    "operatingCost": 927000,
+    "kqkdAds": 1748000
+  },
+  {
+    "date": "2026-11-04",
+    "branchRevenue": 2894000,
+    "cogs": 0,
+    "operatingCost": 3296000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-05",
+    "branchRevenue": 4904000,
+    "cogs": 7500000,
+    "operatingCost": 306000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-06",
+    "branchRevenue": 6363000,
+    "cogs": 0,
+    "operatingCost": 261000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-07",
+    "branchRevenue": 7947000,
+    "cogs": 0,
+    "operatingCost": 429000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-08",
+    "branchRevenue": 4720000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-09",
+    "branchRevenue": 6066000,
+    "cogs": 0,
+    "operatingCost": 1993000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-10",
+    "branchRevenue": 2823000,
+    "cogs": 8137000,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-11",
+    "branchRevenue": 4050000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-12",
+    "branchRevenue": 4580000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-13",
+    "branchRevenue": 3052000,
+    "cogs": 0,
+    "operatingCost": 42000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-14",
+    "branchRevenue": 5718000,
+    "cogs": 0,
+    "operatingCost": 413000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-15",
+    "branchRevenue": 3440000,
+    "cogs": 0,
+    "operatingCost": 72000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-16",
+    "branchRevenue": 2639000,
+    "cogs": 5050000,
+    "operatingCost": 12900000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-17",
+    "branchRevenue": 2175000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-18",
+    "branchRevenue": 4729000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-19",
+    "branchRevenue": 3521000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-20",
+    "branchRevenue": 6760000,
+    "cogs": 0,
+    "operatingCost": 85000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-21",
+    "branchRevenue": 3241000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-22",
+    "branchRevenue": 6955000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-23",
+    "branchRevenue": 4133000,
+    "cogs": 0,
+    "operatingCost": 290000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-24",
+    "branchRevenue": 2745000,
+    "cogs": 0,
+    "operatingCost": 902000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-25",
+    "branchRevenue": 10032000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-26",
+    "branchRevenue": 4174000,
+    "cogs": 0,
+    "operatingCost": 237000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-27",
+    "branchRevenue": 665000,
+    "cogs": 0,
+    "operatingCost": 47000,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-28",
+    "branchRevenue": 6671000,
+    "cogs": 13100000,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-29",
+    "branchRevenue": 8692000,
+    "cogs": 0,
+    "operatingCost": 0,
+    "kqkdAds": 0
+  },
+  {
+    "date": "2026-11-30",
+    "branchRevenue": 5735000,
+    "cogs": 0,
+    "operatingCost": 50000,
+    "kqkdAds": 5000000
+  },
+  {
+    "date": "2026-11-31",
+    "branchRevenue": 0,
+    "cogs": 0,
+    "operatingCost": 62333000,
+    "kqkdAds": 0
+  }
+]

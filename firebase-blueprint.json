@@ -1,0 +1,176 @@
+{
+  "entities": {
+    "DailyMetric": {
+      "title": "DailyMetric",
+      "description": "Aggregated daily business, traffic, ad spend, and financial metrics for pukivn.com",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the dashboard owner",
+          "maxLength": 128
+        },
+        "date": {
+          "type": "string",
+          "description": "Calendar date in YYYY-MM-DD format",
+          "maxLength": 10,
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+        },
+        "revenue": {
+          "type": "number",
+          "description": "Total Haravan order revenue in VND"
+        },
+        "orders": {
+          "type": "integer",
+          "description": "Total Haravan orders count"
+        },
+        "trafficSessions": {
+          "type": "integer",
+          "description": "Website traffic sessions from GA4"
+        },
+        "googleAdsSpend": {
+          "type": "number",
+          "description": "Google Ads daily spend in VND"
+        },
+        "metaAdsSpend": {
+          "type": "number",
+          "description": "Meta Ads daily spend in VND"
+        },
+        "cogs": {
+          "type": "number",
+          "description": "Cost of goods sold from Google Drive finance sheet in VND"
+        },
+        "operatingCost": {
+          "type": "number",
+          "description": "Other operating expenses from Google Drive finance sheet in VND"
+        },
+        "netProfit": {
+          "type": "number",
+          "description": "Calculated net profit in VND"
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "ISO timestamp of last update",
+          "maxLength": 64
+        }
+      },
+      "required": ["ownerId", "date", "revenue", "orders", "netProfit"]
+    },
+    "ConnectionConfig": {
+      "title": "ConnectionConfig",
+      "description": "Non-secret integration configuration and sync status for a data source",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "source": {
+          "type": "string",
+          "maxLength": 32,
+          "pattern": "^[a-z0-9_]+$"
+        },
+        "label": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "accountRef": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "hasSecret": {
+          "type": "boolean"
+        },
+        "lastSyncedAt": {
+          "type": "string",
+          "maxLength": 64
+        },
+        "lastError": {
+          "type": "string",
+          "maxLength": 500
+        }
+      },
+      "required": ["ownerId", "source", "enabled", "status"]
+    },
+    "SyncLog": {
+      "title": "SyncLog",
+      "description": "History of manual or scheduled data sync runs",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "triggeredBy": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "message": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "recordsUpdated": {
+          "type": "integer"
+        },
+        "createdAt": {
+          "type": "string",
+          "maxLength": 64
+        }
+      },
+      "required": ["ownerId", "triggeredBy", "status", "createdAt"]
+    },
+    "IntegrationSecret": {
+      "title": "IntegrationSecret",
+      "description": "Server-only API credentials for external data sources (never client-accessible)",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "source": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "token": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "updatedAt": {
+          "type": "string",
+          "maxLength": 64
+        }
+      },
+      "required": ["ownerId", "source", "token"]
+    }
+  },
+  "firestore": {
+    "/daily_metrics/{metricId}": {
+      "schema": "DailyMetric",
+      "description": "Daily aggregated metrics per owner and date"
+    },
+    "/connections/{connectionId}": {
+      "schema": "ConnectionConfig",
+      "description": "Integration configuration and sync status per owner and source"
+    },
+    "/sync_logs/{logId}": {
+      "schema": "SyncLog",
+      "description": "Sync execution history per owner"
+    },
+    "/integration_secrets/{secretId}": {
+      "schema": "IntegrationSecret",
+      "description": "Server-only integration secrets (deny all client access)"
+    }
+  }
+}

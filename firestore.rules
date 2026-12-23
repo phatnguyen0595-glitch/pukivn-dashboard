@@ -1,0 +1,62 @@
+rules_version = '2';
+
+// Assumed Data Model:
+// - daily_metrics/{metricId}: ownerId (string <= 128), date (YYYY-MM-DD), revenue (number), orders (int), trafficSessions (int), googleAdsSpend (number), metaAdsSpend (number), cogs (number), operatingCost (number), netProfit (number), updatedAt (string)
+// - connections/{connectionId}: ownerId (string <= 128), source (string <= 32), label (string <= 100), enabled (bool), status (string <= 32), accountRef (string <= 500), hasSecret (bool), lastSyncedAt (string), lastError (string <= 500)
+// - sync_logs/{logId}: ownerId (string <= 128), triggeredBy (string <= 32), status (string <= 32), message (string <= 500), recordsUpdated (int), createdAt (string)
+// - integration_secrets/{secretId}: server-only API tokens
+
+// Access Matrix:
+// - daily_metrics: get, list -> authenticated owner (resource.data.ownerId == request.auth.uid); create, update, delete -> false (server Admin SDK only)
+// - connections: get, list -> authenticated owner (resource.data.ownerId == request.auth.uid); create, update, delete -> false (server Admin SDK only)
+// - sync_logs: get, list -> authenticated owner (resource.data.ownerId == request.auth.uid); create, update, delete -> false (server Admin SDK only)
+// - integration_secrets: read, write -> false (server Admin SDK only)
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isTeamMember() {
+      return isAuthenticated()
+        && request.auth.token.email_verified == true
+        && (request.auth.token.email == 'phatnguyen0595@gmail.com'
+            || request.auth.token.email == 'hoainguyen0997@gmail.com'
+            || request.auth.token.email == 'dambaotram2305@gmail.com');
+    }
+
+    function isDocOwner() {
+      return isAuthenticated() && (resource.data.ownerId == request.auth.uid || isTeamMember());
+    }
+
+    match /daily_metrics/{metricId} {
+      allow get, list: if isDocOwner();
+      allow create, update, delete: if false;
+    }
+
+    match /connections/{connectionId} {
+      allow get, list: if isDocOwner();
+      allow create, update, delete: if false;
+    }
+
+    match /sync_logs/{logId} {
+      allow get, list: if isDocOwner();
+      allow create, update, delete: if false;
+    }
+
+    match /dashboard_snapshots/{snapshotId} {
+      allow get, list: if isDocOwner();
+      allow create, update, delete: if false;
+    }
+
+    match /product_analytics/{docId} {
+      allow get, list: if isDocOwner();
+      allow create, update, delete: if false;
+    }
+
+    match /integration_secrets/{secretId} {
+      allow read, write: if false;
+    }
+  }
+}

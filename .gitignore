@@ -1,0 +1,16 @@
+node_modules/
+dist/
+upload/
+.gemini/
+.config/
+.npm/
+.android/
+.gradle/
+.bash_logout
+.bashrc
+.profile
+.gitconfig
+.local/
+.env
+.env.*
+*.log
